@@ -195,7 +195,7 @@ export default async function AdminDashboard() {
             ✏️ Actualizar Gasto Meta
           </Link>
           <a
-            href="https://wa.me/56951555556"
+            href="https://wa.me/56934518062"
             target="_blank"
             rel="noopener noreferrer"
             style={{

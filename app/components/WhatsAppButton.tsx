@@ -12,7 +12,7 @@ export default function WhatsAppButton() {
   if (!mounted) return null;
 
   // Teléfono de atención al cliente Amora Jewelry
-  const phoneNumber = '56951555556';
+  const phoneNumber = '56934518062';
   const defaultMessage = encodeURIComponent('¡Hola Amora Jewelry! ✨ Tengo una consulta sobre una de sus joyas.');
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${defaultMessage}`;
 

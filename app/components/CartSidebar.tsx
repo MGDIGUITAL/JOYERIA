@@ -143,7 +143,7 @@ export default function CartSidebar() {
                 const messageText = `Hola Amora Jewelry, quisiera realizar el siguiente pedido por WhatsApp:\n\n` +
                   cart.map(item => `• ${item.title}${item.size ? ` (Talla: ${item.size})` : ''} - Cantidad: ${item.quantity} - $${(item.price * item.quantity).toLocaleString('es-CL')}`).join('\n') +
                   `\n\nTotal: $${cartTotal.toLocaleString('es-CL')}\n\nQuedo atento a la confirmación para el envío.`;
-                const whatsappUrl = `https://wa.me/56951555556?text=${encodeURIComponent(messageText)}`;
+                const whatsappUrl = `https://wa.me/56934518062?text=${encodeURIComponent(messageText)}`;
 
                 return (
                   <a

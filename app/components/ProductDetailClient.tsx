@@ -288,7 +288,7 @@ export default function ProductDetailClient({ product }: { product: any }) {
             </button>
 
             <a
-              href={`https://wa.me/56951555556?text=${encodeURIComponent(
+              href={`https://wa.me/56934518062?text=${encodeURIComponent(
                 `Hola Amora Jewelry, me gustaría pedir el producto "${product.title}"${
                   selectedSize ? ` (Talla: ${selectedSize})` : ''
                 } - $${product.sale_price?.toLocaleString('es-CL')}`

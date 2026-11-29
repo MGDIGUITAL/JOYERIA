@@ -309,7 +309,7 @@ function Navbar() {
               <p style={{ fontFamily:'Cinzel,serif', fontSize:'0.65rem', letterSpacing:'0.1em', marginBottom:6 }}>SÍGUENOS</p>
               <div style={{ display:'flex', gap:16 }}>
                 <a href="https://www.instagram.com/amorajewelrychile/" target="_blank" rel="noreferrer" style={{ color:S.obsidian, textDecoration:'none' }}>Instagram</a>
-                <a href="https://wa.me/56951555556?text=Hola%20Amora%20Jewelry%2C%20quisiera%20consultar%20por%20sus%20joyas" target="_blank" rel="noreferrer" style={{ color:S.obsidian, textDecoration:'none' }}>WhatsApp</a>
+                <a href="https://wa.me/56934518062?text=Hola%20Amora%20Jewelry%2C%20quisiera%20consultar%20por%20sus%20joyas" target="_blank" rel="noreferrer" style={{ color:S.obsidian, textDecoration:'none' }}>WhatsApp</a>
               </div>
             </div>
           </div>
@@ -660,7 +660,7 @@ const REVIEWS_DATA = [
     date: 'Hace 4 días',
     rating: 5,
     tag: 'Calidad & Acabados',
-    comment: 'La calidad superó totalmente mis expectativas. El brillo de la piedra y el pulido espejo son impecables. Me comuniqué por WhatsApp al +56 9 5155 5556 para confirmar mi talla y la atención fue rápida, amable y muy profesional.',
+    comment: 'La calidad superó totalmente mis expectativas. El brillo de la piedra y el pulido espejo son impecables. Me comuniqué por WhatsApp al +56 9 3451 8062 para confirmar mi talla y la atención fue rápida, amable y muy profesional.',
   },
   {
     id: 3,
@@ -870,7 +870,7 @@ function TestimonialsSection() {
               Explorar Catálogo
             </a>
             <a
-              href="https://wa.me/56951555556?text=Hola%20Amora%20Jewelry%2C%20quisiera%20consultar%20por%20sus%20joyas"
+              href="https://wa.me/56934518062?text=Hola%20Amora%20Jewelry%2C%20quisiera%20consultar%20por%20sus%20joyas"
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -898,7 +898,7 @@ const MODAL_CONTENT: Record<string, { title: string; icon: string; body: React.R
         <p style={{ marginBottom: 16, lineHeight: 1.8 }}>En <strong>Amora Jewelry</strong> tienes <strong>dos formas sencillas</strong> de realizar tu compra:</p>
         <div style={{ marginBottom: 20, padding: '16px 20px', background: '#f9f7f4', borderLeft: '3px solid #B8975A', borderRadius: 4 }}>
           <strong style={{ display: 'block', marginBottom: 8, fontFamily: 'Cinzel,serif', fontSize: '0.75rem', letterSpacing: '0.1em' }}>💬 VÍA WHATSAPP</strong>
-          <p style={{ margin: 0, fontSize: '0.88rem', lineHeight: 1.75 }}>Escríbenos directamente al <strong>+56 9 5155 5556</strong>, cuéntanos qué pieza te interesa y te guiamos en el proceso de compra de forma personalizada. Aceptamos <strong>transferencia bancaria, Mercado Pago y débito/crédito</strong>.</p>
+          <p style={{ margin: 0, fontSize: '0.88rem', lineHeight: 1.75 }}>Escríbenos directamente al <strong>+56 9 3451 8062</strong>, cuéntanos qué pieza te interesa y te guiamos en el proceso de compra de forma personalizada. Aceptamos <strong>transferencia bancaria, Mercado Pago y débito/crédito</strong>.</p>
         </div>
         <div style={{ marginBottom: 20, padding: '16px 20px', background: '#f9f7f4', borderLeft: '3px solid #B8975A', borderRadius: 4 }}>
           <strong style={{ display: 'block', marginBottom: 8, fontFamily: 'Cinzel,serif', fontSize: '0.75rem', letterSpacing: '0.1em' }}>🌐 VÍA SITIO WEB</strong>
@@ -974,11 +974,11 @@ const MODAL_CONTENT: Record<string, { title: string; icon: string; body: React.R
       <div>
         <p style={{ marginBottom: 20, lineHeight: 1.8 }}>Estamos disponibles para atenderte por <strong>tres canales oficiales</strong>. Elige el que más te acomode:</p>
         <div style={{ display: 'grid', gap: 12, marginBottom: 20 }}>
-          <a href="https://wa.me/56951555556?text=Hola%20Amora%20Jewelry%2C%20quisiera%20consultar" target="_blank" rel="noopener noreferrer" style={{ padding: '16px 20px', background: '#f1fdf4', border: '1px solid #c8e6c9', borderRadius: 8, textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 14, transition: 'transform 0.2s' }}>
+          <a href="https://wa.me/56934518062?text=Hola%20Amora%20Jewelry%2C%20quisiera%20consultar" target="_blank" rel="noopener noreferrer" style={{ padding: '16px 20px', background: '#f1fdf4', border: '1px solid #c8e6c9', borderRadius: 8, textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 14, transition: 'transform 0.2s' }}>
             <span style={{ fontSize: '1.8rem' }}>💬</span>
             <div>
               <strong style={{ display: 'block', color: '#1b5e20', fontSize: '0.88rem' }}>WhatsApp / Fono</strong>
-              <span style={{ color: '#2e7d32', fontSize: '0.85rem' }}>+56 9 5155 5556 — Atención L–S 10:00 a 19:00 hrs</span>
+              <span style={{ color: '#2e7d32', fontSize: '0.85rem' }}>+56 9 3451 8062 — Atención L–S 10:00 a 19:00 hrs</span>
             </div>
             <span style={{ marginLeft: 'auto', color: '#4CAF50', fontSize: '0.75rem', fontFamily: 'Cinzel,serif' }}>ESCRIBIR →</span>
           </a>
@@ -1079,7 +1079,7 @@ function Footer() {
               <div style={{ display: 'flex', gap: 10 }}>
                 {[
                   { img: '/amora_instagram.png', href: 'https://www.instagram.com/amorajewelrychile/', title: 'Instagram' },
-                  { img: '/amora_whatsapp.png', href: 'https://wa.me/56951555556?text=Hola%20Amora%20Jewelry%2C%20quisiera%20consultar%20por%20sus%20joyas', title: 'WhatsApp' },
+                  { img: '/amora_whatsapp.png', href: 'https://wa.me/56934518062?text=Hola%20Amora%20Jewelry%2C%20quisiera%20consultar%20por%20sus%20joyas', title: 'WhatsApp' },
                   { img: '/amora_email.png', href: 'mailto:amorajewelrychile@gmail.com', title: 'Email' },
                 ].map(s => (
                   <a key={s.title} href={s.href} title={s.title} target={s.href.startsWith('http') ? '_blank' : undefined} rel={s.href.startsWith('http') ? 'noopener noreferrer' : undefined}
@@ -1155,24 +1155,6 @@ export default function StorefrontClient({ products }: { products: any[] }) {
       </main>
       <Footer />
       <CartSidebar />
-
-      {/* Floating WhatsApp Button */}
-      <a href="https://wa.me/56951555556?text=Hola%20Amora%20Jewelry%2C%20quisiera%20consultar%20por%20sus%20joyas" target="_blank" rel="noopener noreferrer" aria-label="Contáctanos por WhatsApp" style={{
-        position:'fixed', bottom:30, right:30, zIndex:1000,
-        width:56, height:56, borderRadius:'50%',
-        background:'#FFFFFF', border:'1px solid #E3DBCC',
-        boxShadow:'0 4px 16px rgba(0,0,0,0.1)',
-        display:'flex', alignItems:'center', justifyContent:'center',
-        transition:'transform 0.3s ease, box-shadow 0.3s ease',
-        padding:12
-      }}
-        onMouseEnter={e=>{ e.currentTarget.style.transform='scale(1.1)'; e.currentTarget.style.boxShadow='0 6px 20px rgba(184,151,90,0.3)'; }}
-        onMouseLeave={e=>{ e.currentTarget.style.transform='scale(1)'; e.currentTarget.style.boxShadow='0 4px 16px rgba(0,0,0,0.1)'; }}
-      >
-        <div style={{ position:'relative', width:'100%', height:'100%' }}>
-          <Image src="/amora_whatsapp.png" alt="WhatsApp" fill style={{ objectFit:'contain' }} />
-        </div>
-      </a>
     </>
   );
 }

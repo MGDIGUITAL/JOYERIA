@@ -95,14 +95,14 @@ const jewelryStoreSchema = {
   logo: 'https://amorajewelry.cl/icon-512.png',
   image: 'https://amorajewelry.cl/og-image.png',
   description: 'Tienda de alta joyería y accesorios de lujo en Chile. Anillos, collares, pulseras y aros exclusivos.',
-  telephone: '+56951555556',
+  telephone: '+56934518062',
   priceRange: '$$$',
   address: {
     '@type': 'PostalAddress',
     addressCountry: 'CL',
   },
   sameAs: [
-    'https://wa.me/56951555556',
+    'https://wa.me/56934518062',
   ],
 };
 
