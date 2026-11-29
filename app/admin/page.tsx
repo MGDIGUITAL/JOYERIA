@@ -66,8 +66,8 @@ export default async function AdminDashboard() {
   const products = productsData || [];
   
   // 3. Fetch Expenses
-  const { data: expensesData } = await supabaseAdmin.from('expenses').select('amount');
-  const expenses = expensesData || [];
+  const { data: expensesData } = await supabaseAdmin.from('expenses').select('*');
+  const expenses: any[] = expensesData || [];
 
   // --- Calculations ---
   
